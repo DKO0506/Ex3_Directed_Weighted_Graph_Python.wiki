@@ -25,17 +25,17 @@ We made comparisons on **Directed & Weighted Graph** between:
 
 ## **The comparison was on six different sized graphs in ascending order:**
 
-1.G_10_80 - 10 Vertices and 80 Edges
+**1. G_10_80 - 10 Vertices and 80 Edges**
 
-2.G_100_800 - 100 Vertices and 800 Edges
+**2. G_100_800 - 100 Vertices and 800 Edges**
 
-3.G_1000_8000 - 1000 Vertices and 8000 Edges
+**3. G_1000_8000 - 1000 Vertices and 8000 Edges**
 
-4.G_10000_80000 - 10000 Vertices and 80000 Edges
+**4. G_10000_80000 - 10000 Vertices and 80000 Edges**
 
-5.G_20000_160000 - 20000 Vertices and 160000 Edges
+**5. G_20000_160000 - 20000 Vertices and 160000 Edges**
 
-6.G_30000_240000 - 30000 Vertices and 240000 Edges
+**6. G_30000_240000 - 30000 Vertices and 240000 Edges**
 
 
 
