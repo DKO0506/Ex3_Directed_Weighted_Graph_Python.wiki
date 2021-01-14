@@ -6,11 +6,11 @@
 
 We made comparisons on **Directed & Weighted Graph** between:
 
-- **Directed Weighted Graph implementation in Python (Ex3)**
+- **Directed Weighted Graph implementation in Python (Ex3)** - as **Purple**
 
-- **Directed Weighted Graph implementation in Java (Ex2)**
+- **Directed Weighted Graph implementation in Java (Ex2)** - as **Orange**
 
-- **NetworkX in Python**
+- **NetworkX in Python** - as **Green**
 
 ***
 
